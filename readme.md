@@ -2,7 +2,7 @@
 
 **✨ From creative brief to reviewed brand video.**
 
-[![Status: Seven Films](https://img.shields.io/badge/Status-Seven_Films-10B981?style=for-the-badge)](#-project-status)
+[![Status: Ten Films](https://img.shields.io/badge/Status-Ten_Films-10B981?style=for-the-badge)](#-project-status)
 [![Focus: AI Video](https://img.shields.io/badge/Focus-AI_Video-8B5CF6?style=for-the-badge)](#-intended-workflow)
 [![Notes: Session Log](https://img.shields.io/badge/Notes-Session_Log-0D9488?style=for-the-badge)](session.md)
 [![GitHub: Public Repository](https://img.shields.io/badge/GitHub-Public_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AINxtGenDev/video)
@@ -37,6 +37,9 @@ Generated with the [openrouter-video skill](https://openrouter.ai/skills/openrou
 | 📚 Funny clip: books shelve themselves | `plessl-wan-funny-books-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
 | 🛋️ Funny clip: cushions tidy the sofa | `plessl-wan-funny-cushions-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
 | 👟 Funny clip: shoes park on the rack | `plessl-wan-funny-shoes-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
+| 🍲 Funny clip: every pot finds its lid | `plessl-wan-funny-kitchen-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
+| 🦆 Funny clip: towels roll up, duck on top | `plessl-wan-funny-bathroom-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
+| 👗 Funny clip: the clothes chair empties itself | `plessl-wan-funny-bedroom-480p.mp4` | `alibaba/wan-3.0`, one 10 s generation | 12.5 s · 854×480 · 30 fps | USD 0.30 |
 
 All were natively generated at 480p in 16:9, H.264 + AAC. The scenes are AI-generated illustrations, not client projects. Wan has returned an audio track even with `generate_audio: false` (the 8 November jobs did, the 4 December jobs did not), so any source audio is removed in post-production.
 

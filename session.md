@@ -386,3 +386,31 @@ The user reaffirmed that session information should be updated, committed, and p
 ### README update — 4 December 2026
 
 - User requested updating the README film table. Updated [readme.md](readme.md): the status badge now reads "Seven Films", the landscape-films table lists the books, cushions, and shoes clips (model, output, USD 0.30 each), the section heading covers both dates, and the notes on the AI marking and the Wan audio quirk reflect the newer clips.
+
+## Three room-themed funny Wan 3.0 clips — 4 December 2026
+
+- User requested another three funny videos with Wan 3.0, themed kitchen, bathroom, and bedroom ("sleepingroom").
+- Live catalog check again confirmed 480p, 16:9, and 10 s. Generated three 10 s, 480p, 16:9 text-to-video jobs in parallel with `alibaba/wan-3.0` through the openrouter-video skill, with no retakes and no client assets uploaded. Same Viennese period apartment look and cream/sage/blush palette as before.
+
+| Clip | Concept | Job ID | Reported cost | Caption |
+| --- | --- | --- | ---: | --- |
+| Kitchen | Lids roll along the worktop to their pots; the pots stack and move into the cabinet; one small pot and lid stay out | `gen-vid-1796373397-cUhA2uoC7O3Xihp8Plwj` | USD 0.30 | „Jeder Topf findet seinen Deckel. Und seinen Platz.“ |
+| Bathroom | Towels roll themselves into a pyramid on the shelf; a rubber duck settles on top | `gen-vid-1796373397-SB55u1tLU8SiH26ZmrSj` | USD 0.30 | „Alles hat seinen Platz. Sogar die Ente.“ |
+| Bedroom | The clothes heap on the chair hangs and folds itself into the wardrobe; the bed makes itself; the wardrobe closes | `gen-vid-1796373397-TZVlIPBAmqmeGWbG13FW` | USD 0.30 | „Der Kleiderstuhl hat ausgedient. Endlich wieder nur ein Stuhl.“ |
+
+- **Total reported cost: USD 0.90** (USD 0.30 each). Today's OpenRouter spend is USD 1.80 for six clips.
+- Each source was natively 854×480, 30 fps, 10.0 s, with a video stream only.
+- Observed quirk: in the bedroom clip the clothes heap starts on the floor around the chair rather than on it, and the chair's prompted "relieved shake" is not evident in the sampled frames. Accepted.
+- Post-production is identical to the other funny clips (cream fade-in, caption at 6.2–9.2 s, 44×42 px AI seal until 9.2 s, 1 s dissolve to the brand end card, brand instrumental). Script: `outputs/plessl-wan-funny-rooms/finish.sh`.
+- **Delivered** (each checked with `ffprobe`: 12.5 s, 854×480, 30 fps, 375 frames, H.264 High plus AAC stereo 48 kHz; full FFmpeg decode passed; music measured −19.2 LUFS integrated, not auditioned):
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-kitchen-480p.mp4` | 2,138,505 | `a29c20ce38332659aae53198728eee94e259d25c2b8e8d16a78e2302ede94bf4` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-bathroom-480p.mp4` | 2,159,727 | `45b7f6f19f71f0444ab9551557be9d03bbdc534fdf73a1c90dd77b2c3142aa64` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-bedroom-480p.mp4` | 2,134,025 | `9fcb2a1bab6c90e13ecf96ca58d228b626fb7bb7e1aab7e4d7f73740a61c961a` |
+
+- One-frame-per-second sheets of all three sources, and four frames of each finished clip (scene, caption, dissolve, end card), were visually checked.
+- The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms/`.
+- Updated [readme.md](readme.md): badge now "Ten Films", three new rows in the landscape-films table.
+- Next: user review of the six December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
