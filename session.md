@@ -379,6 +379,10 @@ The user reaffirmed that session information should be updated, committed, and p
 | `/home/nuc8/05_development/44_video/plessl-wan-funny-shoes-480p.mp4` | 2,113,301 | `1972a90044c79f9a5102d0889ba922349d758e43fd0cd49b307b5b7734732b0c` |
 
 - One-frame-per-second sheets of all three sources and of the finished books and shoes clips were visually checked; the finished cushions clip was checked by `ffprobe` and decode only.
-- The root MP4s are ignored via `/plessl-wan-funny-*-480p.mp4`. Working files are in the ignored `outputs/plessl-wan-funny-more/`. The README film table was not updated.
+- The root MP4s are ignored via `/plessl-wan-funny-*-480p.mp4`. Working files are in the ignored `outputs/plessl-wan-funny-more/`.
 - User reaffirmed that session information should be updated, committed, and pushed automatically.
 - Next: user review of the three clips (motion, captions, music level). Earlier open items (credential rotation, Seedance film review) are unchanged.
+
+### README update — 4 December 2026
+
+- User requested updating the README film table. Updated [readme.md](readme.md): the status badge now reads "Seven Films", the landscape-films table lists the books, cushions, and shoes clips (model, output, USD 0.30 each), the section heading covers both dates, and the notes on the AI marking and the Wan audio quirk reflect the newer clips.
