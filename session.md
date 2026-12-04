@@ -414,3 +414,31 @@ The user reaffirmed that session information should be updated, committed, and p
 - The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms/`.
 - Updated [readme.md](readme.md): badge now "Ten Films", three new rows in the landscape-films table.
 - Next: user review of the six December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
+
+## Office, garage, and cellar funny Wan 3.0 clips — 4 December 2026
+
+- User requested another three funny videos with Wan 3.0, themed office, garage, and cellar, and asked for the session information to be updated, committed, and pushed when finished.
+- Generated three 10 s, 480p, 16:9 text-to-video jobs in parallel with `alibaba/wan-3.0` through the openrouter-video skill, with no retakes and no client assets uploaded. The catalog values (480p, 16:9, 10 s) were confirmed earlier the same day and not re-queried for this batch.
+
+| Clip | Concept | Job ID | Reported cost | Caption |
+| --- | --- | --- | ---: | --- |
+| Office | Loose paper flutters into binders, the binders line up on the shelf, pens jump into the cup, a late sheet follows | `gen-vid-1796373865-LtaQyZA6rLphOnSBv1mo` | USD 0.30 | „Papierkram, der sich selbst ablegt. Davon träumen wir alle.“ |
+| Garage | Tools hang themselves on the sage pegboard, the hose coils onto the wall, the pink bicycle hangs itself up | `gen-vid-1796373865-Oy515OCX1O1O0RHCUz5A` | USD 0.30 | „Jedes Werkzeug an seinem Haken. Na gut, fast jedes.“ |
+| Cellar | Boxes and preserving jars fill the shelves in a vaulted cellar, the sled and rug stand aside, one jar stays on the floor | `gen-vid-1796373866-nZdO10t3VPQIMDXa64Ho` | USD 0.30 | „Im Keller ist noch Platz. Man muss ihn nur finden.“ |
+
+- **Total reported cost: USD 0.90** (USD 0.30 each). Today's OpenRouter spend is USD 2.70 for nine clips.
+- Each source was natively 854×480, 30 fps, 10.0 s, with a video stream only.
+- Captions were chosen after viewing the footage. Observed deviations from the prompts: in the garage many tools stay scattered on the floor and the bicycle hangs vertically on the wall rather than parking upright (the caption plays on the leftover tools); in the cellar the last jar stays on the floor and the sled leans against the wall rather than hanging on a hook; in the office the cable disappears rather than coiling visibly at the end. All accepted.
+- Post-production is identical to the other funny clips (cream fade-in, caption at 6.2–9.2 s, 44×42 px AI seal until 9.2 s, 1 s dissolve to the brand end card, brand instrumental). Script: `outputs/plessl-wan-funny-rooms2/finish.sh`.
+- **Delivered** (each checked with `ffprobe`: 12.5 s, 854×480, 30 fps, 375 frames, H.264 High plus AAC stereo 48 kHz; full FFmpeg decode passed; music measured −19.2 LUFS integrated, not auditioned):
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-office-480p.mp4` | 1,972,771 | `1c5a458245919cc35f34f3c5af9c3de53de66b0e6c328a4dc6382df6c8a001fe` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-garage-480p.mp4` | 2,287,211 | `1b2104be5750fd0127b7c639a2a37dca9b36dcb0a8b1261b46eba6fe4c9939a2` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-cellar-480p.mp4` | 2,613,968 | `b78c8386be830ef03480ea652e5c2ee17b0234aa3d7ad53e7a0c39ee21fe9147` |
+
+- One-frame-per-second sheets of all three sources, and four frames of each finished clip (scene, caption, dissolve, end card), were visually checked.
+- The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms2/`.
+- Updated [readme.md](readme.md): badge now "Thirteen Films", three new rows in the landscape-films table.
+- Next: user review of the nine December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
