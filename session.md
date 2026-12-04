@@ -442,3 +442,30 @@ The user reaffirmed that session information should be updated, committed, and p
 - The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms2/`.
 - Updated [readme.md](readme.md): badge now "Thirteen Films", three new rows in the landscape-films table.
 - Next: user review of the nine December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
+
+## Garden, balcony, and children's room funny Wan 3.0 clips — 4 December 2026
+
+- User requested another three funny videos with Wan 3.0, themed garden, balcony, and children's room, and again asked for the session information to be updated, committed, and pushed when finished.
+- Generated three 10 s, 480p, 16:9 text-to-video jobs in parallel with `alibaba/wan-3.0` through the openrouter-video skill, with no retakes and no client assets uploaded. The catalog values (480p, 16:9, 10 s) were confirmed earlier the same day and not re-queried for this batch.
+
+| Clip | Concept | Job ID | Reported cost | Caption |
+| --- | --- | --- | ---: | --- |
+| Garden | Tools hop into the sage-green shed, terracotta pots line up on the shelf, the hose coils itself, a garden gnome takes its place by the roses | `gen-vid-1796382494-joFMiKEboysYkmBLZ21E` | USD 0.30 | „Ordnung wächst nicht von allein. Der Zwerg passt jetzt auf.“ |
+| Balcony | Table and chairs unfold, cushions land on the seats, geraniums hop into the railing boxes, fairy lights glow, a pot of basil lands on the table | `gen-vid-1796382494-jtoulmXgLFiQsaDPvx8z` | USD 0.30 | „Kleiner Balkon, viel Platz. Sogar fürs Basilikum.“ |
+| Children's room | Blocks jump into the toy chest, plush animals march off, cars and books park on the shelf, a teddy bear tucks itself into bed | `gen-vid-1796382494-MrEpFVey2xnLjw7UmVFc` | USD 0.30 | „Aufräumen im Kinderzimmer? Ein Kinderspiel.“ |
+
+- **Total reported cost: USD 0.90** (USD 0.30 each). Today's OpenRouter spend is USD 3.60 for twelve clips.
+- Each source was natively 854×480, 30 fps, 10.0 s, with a video stream only. All three followed their prompts closely in the sampled frames; captions were chosen after viewing the footage.
+- Post-production is identical to the other funny clips (cream fade-in, caption at 6.2–9.2 s, 44×42 px AI seal until 9.2 s, 1 s dissolve to the brand end card, brand instrumental). Script: `outputs/plessl-wan-funny-rooms3/finish.sh`.
+- **Delivered** (each checked with `ffprobe`: 12.5 s, 854×480, 30 fps, 375 frames, H.264 High plus AAC stereo 48 kHz; full FFmpeg decode passed; music measured −19.2 LUFS integrated, not auditioned):
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-garden-480p.mp4` | 3,912,026 | `a719348057343b2bdf82864706230e70a060c9b1e896530bab832609837b6c3e` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-balcony-480p.mp4` | 3,523,313 | `198b88edbe53510ab11a468f365895a57bd6e350723c129ff6b7d9f23bef6265` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-kidsroom-480p.mp4` | 2,416,236 | `7d222b28d91daaf60bd2ad5172b66153bae241a70e2d254bd09920811d62966d` |
+
+- One-frame-per-second sheets of all three sources, and four frames of each finished clip (scene, caption, dissolve, end card), were visually checked.
+- The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms3/`.
+- Updated [readme.md](readme.md): badge now "Sixteen Films", three new rows in the landscape-films table.
+- Next: user review of the twelve December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
