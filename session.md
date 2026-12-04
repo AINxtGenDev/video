@@ -353,3 +353,32 @@ The user reaffirmed that session information should be updated, committed, and p
 - User requested the same seal on `plessl-seedance-marketing-480p.mp4`. The previous version was backed up as the ignored `outputs/plessl-seedance-marketing/plessl-seedance-marketing-480p.no-seal.mp4`.
 - Re-rendered from the same three Seedance segments with the identical edit. The 44×42 px seal sits 10 px from the right edge and 8 px from the top. The readable text label „KI-generierte Symbolszenen“ was kept and moved directly below the seal, aligned to its right edge, because the seal's text is illegible at 44 px and this film shows realistic interiors. Both fade in at 0.6 s and out by 16.3 s, so neither appears on the end card. No new generation, no cost.
 - Checked with `ffprobe`: 20.33 s, 854×480, 24 fps, 488 frames, H.264 + AAC, 3,055,781 bytes. SHA-256 `8e11f765cbec42943dab468911723af008eeec7c51ee840ad47566d408622fc8`. Full decode passed, and the frame at 8 s plus a zoomed crop were visually checked.
+
+## Three more funny Wan 3.0 clips — 4 December 2026
+
+- User requested three more funny 480p videos like `plessl-wan-funny-480p.mp4`, using `alibaba/wan-3.0` through the openrouter-video skill.
+- Live catalog check confirmed 480p, 16:9, and 2–30 s. The OpenRouter key authenticated with about USD 49.81 remaining before the jobs.
+- Generated three 10 s, 480p, 16:9 text-to-video jobs in parallel, one per concept, with no retakes and no client assets uploaded. All are set in the same calm Viennese period apartment with the cream/sage/blush palette:
+
+| Clip | Concept | Job ID | Reported cost | Caption |
+| --- | --- | --- | ---: | --- |
+| Books | Scattered books stand up, waddle to the oak shelf and line up by colour | `gen-vid-1796372814-TR9ZLqBAUQ8u7ZRdGBiv` | USD 0.30 | „Ordnung kann so leicht sein. Zumindest im Film.“ |
+| Cushions | Cushions hop onto the sofa into a neat row; a late blush cushion squeezes into the middle | `gen-vid-1796372814-drN0D7nFVsKcJlXsW6LV` | USD 0.30 | „Von selbst räumt sich leider nichts auf. Dabei helfen wir.“ |
+| Shoes | Shoes in the hallway pair up and park on the shoe rack; a small pink pair arrives last | `gen-vid-1796372814-K4OOXGgWdrMdBzRttH63` | USD 0.30 | „Alle finden ihren Platz. Auch die Nachzügler.“ |
+
+- **Total reported cost: USD 0.90.** Each job reported USD 0.30 for 10 s (USD 0.03 per second), lower than the USD 0.425 reported for the 10 s clip on 8 November. The catalog still lists USD 0.05 per second at 480p; the reason for the lower charge was not investigated.
+- Each source was natively 854×480, 30 fps, 10.0 s. Unlike the earlier Wan jobs, these three contained a video stream only, with no audio track.
+- Observed quirks: the cushion blanket is draped rather than folded as prompted, and the shoes clip ends with a dark shoe and the small pink pair on top of the rack rather than the prompted "helping" gesture. Both were accepted as playful motion.
+- Post-production is identical to the first funny clip: 0.6 s fade-in from cream, caption at 6.2–9.2 s, the 44×42 px AI seal in the upper right (0.5–9.2 s, not on the end card), a 1 s dissolve into the existing brand end card, and the brand instrumental with fades. Script: `outputs/plessl-wan-funny-more/finish.sh`.
+- **Delivered** (each checked with `ffprobe`: 12.5 s, 854×480, 30 fps, 375 frames, H.264 High plus AAC stereo 48 kHz; full FFmpeg decode passed; music measured −19.2 LUFS integrated, not auditioned):
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-books-480p.mp4` | 1,889,835 | `8f55b5cad0483f0df518d56d74a2fae7ef591a1b71e4f4bd0489d6b440df4344` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-cushions-480p.mp4` | 1,873,275 | `fdd2335cd0d10f7930e385d1de5b4837748d40e41fd982bf6145377e21644b09` |
+| `/home/nuc8/05_development/44_video/plessl-wan-funny-shoes-480p.mp4` | 2,113,301 | `1972a90044c79f9a5102d0889ba922349d758e43fd0cd49b307b5b7734732b0c` |
+
+- One-frame-per-second sheets of all three sources and of the finished books and shoes clips were visually checked; the finished cushions clip was checked by `ffprobe` and decode only.
+- The root MP4s are ignored via `/plessl-wan-funny-*-480p.mp4`. Working files are in the ignored `outputs/plessl-wan-funny-more/`. The README film table was not updated.
+- User reaffirmed that session information should be updated, committed, and pushed automatically.
+- Next: user review of the three clips (motion, captions, music level). Earlier open items (credential rotation, Seedance film review) are unchanged.
