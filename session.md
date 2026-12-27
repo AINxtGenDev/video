@@ -469,3 +469,26 @@ The user reaffirmed that session information should be updated, committed, and p
 - The root MP4s are covered by the existing `/plessl-wan-funny-*-480p.mp4` ignore rule. Working files are in the ignored `outputs/plessl-wan-funny-rooms3/`.
 - Updated [readme.md](readme.md): badge now "Sixteen Films", three new rows in the landscape-films table.
 - Next: user review of the twelve December clips. Earlier open items (credential rotation, Seedance film review) are unchanged.
+
+## HappyWan model test and three-model comparison — 27 December 2026
+
+- User requested a test of `alibaba/happywan` and a comparison table with `alibaba/wan-3.0` and `bytedance/seedance-2.5`.
+- Live catalog check: `alibaba/happywan` (canonical `happywan-20261207`) supports 480p/720p/1080p, 2–45 s, six aspect ratios, first/last frame, audio, seed, and the tasks generate, edit, and extend. A faster `alibaba/happywan-prime` also lists 4K.
+- Submitted one HappyWan job with the same generic text-to-video request as the 8 November tests (5 s, 480p, 16:9, `generate_audio: false`, no client assets). The Wan and Seedance clips from 8 November were reused, not regenerated.
+
+| | HappyWan | Wan 3.0 | Seedance 2.5 |
+| --- | --- | --- | --- |
+| Job ID | `gen-vid-1798374123-hHJRaGyPnecsXPQbz8W4` | `gen-vid-1794138135-dTuVW4ixLoZVis1KtFsS` | `gen-vid-1794138135-KfDMb8pqbTb465gaBnlg` |
+| Date | 2026-12-27 | 2026-11-08 | 2026-11-08 |
+| Reported cost (5 s) | USD 0.25 | USD 0.2125 | USD 0.5183 |
+| Time to completion | ~1 min 41 s | ~3 min | ~2 min |
+| Output (`ffprobe`) | 854×480, 24 fps, 5.04 s, H.264 | 854×480, 30 fps, 5.04 s, H.264 | 854×480, 24 fps, 5.04 s, H.264 |
+| Audio track despite `generate_audio: false` | No | Yes | No |
+| Video bitrate | 2.1 Mbit/s | 3.2 Mbit/s | 3.6 Mbit/s |
+
+- The HappyWan file passed a full FFmpeg decode. One-frame-per-second sheets and a mid-clip frame of all three clips were visually checked; motion was not reviewed in playback. HappyWan gave the brightest and most completely furnished room, but a bouclé-like sofa instead of linen. Wan 3.0 matched the linen sofa most literally. Seedance 2.5 was the most cinematic and the darkest.
+- The OpenRouter endpoints API currently reports a 40% discount for Wan 3.0 and none for the other two. USD 0.05 less 40% is USD 0.03 per second, which matches the USD 0.30 charged per 10 s clip on 4 December and likely explains that lower price.
+- Limitation: one clip per model, an almost static scene, and different test dates. This does not test object motion, which the funny clips depend on.
+- Files are in the ignored `outputs/or-test-happywan-5s-480p/`. SHA-256 of `video.mp4`: `b4b8bc2975fd5e3db1b48f5f5d0896abadeabe192729957015770fc2c9982c43`. Spend: USD 0.25.
+- Also new in the catalog and untested: `bytedance/seedance-2.6` and `bytedance/seedance-2.6-flash`.
+- Next: user decides whether to run a motion-heavy comparison. Earlier open items (credential rotation, Seedance film review, review of the twelve December clips) are unchanged.
