@@ -533,6 +533,7 @@ The user reaffirmed that session information should be updated, committed, and p
 - Both clips followed the timed beats closely. Observed deviations: Santa's hand and bell cover his face from about 5 to 8 s, and part of his back stays visible while he hides behind the sofa. In the portrait clip the first sock passes in front of the face for a moment at about 9 s before it lands on the shoulder.
 - Neither clip carries the AI seal, the same as the two earlier HappyWan clips.
 - Privacy: photos and finished videos stay local and are excluded through `.git/info/exclude`. Working files are in the ignored `outputs/happywan-santa-call-20s-480p/` and `outputs/happywan-portrait-20s-480p/`. The README film table was not changed.
+- After delivery the user renamed the portrait clip and removed the Santa clip from the project root. The generated originals of both remain in the ignored `outputs/` folders above. The user confirmed again that the portrait shows Claudia.
 - OpenRouter spend on 27 December is now USD 4.25 (2.25 earlier, 2.00 for these clips).
 
 ### Session handoff — 27 December 2026 (updated)
