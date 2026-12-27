@@ -517,3 +517,28 @@ The user reaffirmed that session information should be updated, committed, and p
   2. **Consent:** confirm that everyone shown agrees before either private clip is shared.
   3. Motion-heavy comparison of HappyWan with Wan 3.0 (about USD 0.50) was offered and not decided. `bytedance/seedance-2.6` is untested.
   4. Carried over: rotation of the credentials exposed on 8 November, review of the Seedance marketing film, and review of the twelve December clips.
+
+## Two more HappyWan funny clips: Santa's phone call and Claudia's portrait — 27 December 2026
+
+- User requested two more funny videos from supplied photos, with the same model and settings as the two Christmas clips above: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, photo as `first_frame`, prompt timed in 4-second beats, "no speech". There were no retakes.
+- **Consent:** the second photo is a portrait of Claudia. The user confirmed before upload that Claudia's written consent has been given. This lifts the earlier "no portrait upload" rule for this photo and this clip only.
+- The portrait photo is upright (4:5), so the user chose `aspect_ratio: "3:4"` for it. It was cropped by 71 px on the left and scaled to 960×1280. The Santa photo was scaled to 1280×720 and used with `16:9`. Metadata was stripped from both.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Santa's secret phone call | `gen-vid-1798376454-N7FydSpz7zmEgJmCBUAZ` | USD 1.00 | ~5 min 18 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+| Claudia's portrait and the striped sock | `gen-vid-1798376744-Niekw2iPzC9gB2NiQSQO` | USD 1.00 | ~5 min 13 s | 560×752, 24 fps, 20.04 s, H.264 + AAC |
+
+- Both files passed a full FFmpeg decode. One-frame-per-second sheets and enlarged frames of the key moments were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned.
+- Both clips followed the timed beats closely. Observed deviations: Santa's hand and bell cover his face from about 5 to 8 s, and part of his back stays visible while he hides behind the sofa. In the portrait clip the first sock passes in front of the face for a moment at about 9 s before it lands on the shoulder.
+- Neither clip carries the AI seal, the same as the two earlier HappyWan clips.
+- Privacy: photos and finished videos stay local and are excluded through `.git/info/exclude`. Working files are in the ignored `outputs/happywan-santa-call-20s-480p/` and `outputs/happywan-portrait-20s-480p/`. The README film table was not changed.
+- OpenRouter spend on 27 December is now USD 4.25 (2.25 earlier, 2.00 for these clips).
+
+### Session handoff — 27 December 2026 (updated)
+
+- Open items:
+  1. **User review** of all four private clips with sound. The notes on the reindeer clip in the previous handoff still apply.
+  2. **Consent:** confirm that everyone shown agrees before a clip is shared. Written consent is confirmed for Claudia's portrait clip only.
+  3. Decide whether Claudia's portrait clip stays private or becomes a brand film. If it is published, add the AI seal and a README entry first.
+  4. Carried over: motion-heavy comparison of HappyWan with Wan 3.0 (about USD 0.50), rotation of the credentials exposed on 8 November, review of the Seedance marketing film, and review of the twelve December clips.
