@@ -507,3 +507,13 @@ The user reaffirmed that session information should be updated, committed, and p
 - HappyWan followed the timed beats closely in both clips. Observed deviation: the reindeer's red nose turns brown from about 11 s onward.
 - Privacy: the photos and finished videos stay local and are excluded through `.git/info/exclude`, so their file names are not published. Working files are in the ignored `outputs/happywan-kitten-20s-480p/` and `outputs/happywan-reindeer-20s-480p/`.
 - OpenRouter spend on 27 December: USD 2.25 (0.25 for the model test, 2.00 for these clips).
+
+### Session handoff — 27 December 2026
+
+- Published in this session: `241a942` (HappyWan test and three-model comparison) and `739ee40` (two private Christmas clips).
+- Current model choice: Wan 3.0 remains the recommendation for short 480p clips while its 40% discount lasts (USD 0.03 per second against USD 0.05 for HappyWan). HappyWan suits clips longer than 30 s and followed timed multi-beat prompts well in the two 20 s clips.
+- Open items:
+  1. **User review** of the two private clips with sound. In the reindeer clip, check one face that the source photo shows only in profile, the nose that turns brown from about 11 s, and the closing wink, which looks more like both eyes closing. A retake would cost about USD 1.00 and has not been requested.
+  2. **Consent:** confirm that everyone shown agrees before either private clip is shared.
+  3. Motion-heavy comparison of HappyWan with Wan 3.0 (about USD 0.50) was offered and not decided. `bytedance/seedance-2.6` is untested.
+  4. Carried over: rotation of the credentials exposed on 8 November, review of the Seedance marketing film, and review of the twelve December clips.
