@@ -492,3 +492,18 @@ The user reaffirmed that session information should be updated, committed, and p
 - Files are in the ignored `outputs/or-test-happywan-5s-480p/`. SHA-256 of `video.mp4`: `b4b8bc2975fd5e3db1b48f5f5d0896abadeabe192729957015770fc2c9982c43`. Spend: USD 0.25.
 - Also new in the catalog and untested: `bytedance/seedance-2.6` and `bytedance/seedance-2.6-flash`.
 - Next: user decides whether to run a motion-heavy comparison. Earlier open items (credential rotation, Seedance film review, review of the twelve December clips) are unchanged.
+
+## Two private HappyWan Christmas clips — 27 December 2026
+
+- User requested two funny 20-second 480p videos with `alibaba/happywan`, each based on a private photo they supplied. These are personal clips, unrelated to the claudiaplessl.at films.
+- Each photo was downscaled to 1280×720, stripped of metadata, and sent as `first_frame`. Both jobs used `duration: 20`, `resolution: "480p"`, `aspect_ratio: "16:9"`, `generate_audio: true`, and a prompt timed in 4-second beats with "no speech". There were no retakes.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Kitten and powdered-sugar cookie | `gen-vid-1798374845-pYfrm3HmCIGZgFktS0MA` | USD 1.00 | ~4 min 52 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+| Reindeer and Santa hat | `gen-vid-1798374923-Hbvd7pOYFLSRlZMZIuD2` | USD 1.00 | ~5 min 9 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+
+- Both files passed a full FFmpeg decode, and one-frame-per-second sheets were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned.
+- HappyWan followed the timed beats closely in both clips. Observed deviation: the reindeer's red nose turns brown from about 11 s onward.
+- Privacy: the photos and finished videos stay local and are excluded through `.git/info/exclude`, so their file names are not published. Working files are in the ignored `outputs/happywan-kitten-20s-480p/` and `outputs/happywan-reindeer-20s-480p/`.
+- OpenRouter spend on 27 December: USD 2.25 (0.25 for the model test, 2.00 for these clips).
