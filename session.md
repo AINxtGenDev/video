@@ -543,3 +543,27 @@ The user reaffirmed that session information should be updated, committed, and p
   2. **Consent:** confirm that everyone shown agrees before a clip is shared. Written consent is confirmed for Claudia's portrait clip only.
   3. Decide whether Claudia's portrait clip stays private or becomes a brand film. If it is published, add the AI seal and a README entry first.
   4. Carried over: motion-heavy comparison of HappyWan with Wan 3.0 (about USD 0.50), rotation of the credentials exposed on 8 November, review of the Seedance marketing film, and review of the twelve December clips.
+
+## Three private HappyWan portrait clips — 29 December 2026 (in progress)
+
+- User requested three funny videos, each from one photo of a private portrait series, with the same properties as the 27 December portrait clip: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `aspect_ratio: "3:4"`, `generate_audio: true`, photo as `first_frame`, prompt timed in 4-second beats, "no speech".
+- **Consent:** the user confirmed before each upload that the person shown has agreed. The confirmation covers the whole photo series in the user's local folder. It covers uploading and generating, not publishing.
+- The photos (1024×1536) were cropped to 1024×1365, scaled to 960×1280, and stripped of metadata.
+- A live catalog check on 29 December showed unchanged HappyWan limits and price (USD 0.05 per second at 480p), so about USD 1.00 is expected per clip.
+
+| Clip | Job ID | Working folder in `outputs/` | Status at 16:50 |
+| --- | --- | --- | --- |
+| Evening salon and the sparrow | `gen-vid-1798559348-9x59eLCt9PdXfPLmreIp` | `happywan-salon-20s-480p/` | Submitted, not finished |
+| Evening lounge and the toy duck | `gen-vid-1798559354-YRXmZaYfuiY89GztCARC` | `happywan-bar-20s-480p/` | Submitted, not finished |
+| Orange studio and the soap bubbles | `gen-vid-1798559400-6cVGiVxtZPtn7GsHjaCR` | `happywan-orange-20s-480p/` | Submitted, not finished |
+
+- Privacy: photos, videos, and their file names stay out of Git (`outputs/` is ignored, and local names are in `.git/info/exclude`). The README film table is not changed.
+
+### Session handoff — 29 December 2026
+
+- Remaining steps for these clips:
+  1. Poll the three job IDs and download each file to `video.mp4` in its working folder. Do not submit again: `submit.json` in each folder shows that the job was already paid for.
+  2. Check each file with `ffprobe`, a full FFmpeg decode, and a one-frame-per-second sheet.
+  3. Move the finished videos to the user's local photo folder, as requested.
+  4. Record actual cost, time, output data, and deviations here.
+- Open items from 27 December are unchanged: user review of the four private clips, consent before sharing, the decision on Claudia's portrait clip, the motion comparison, credential rotation, review of the Seedance film, and review of the twelve December clips.
