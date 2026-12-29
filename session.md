@@ -570,3 +570,22 @@ The user reaffirmed that session information should be updated, committed, and p
 - OpenRouter spend on 29 December: USD 3.00.
 - New open items: user review of the three clips with sound, and the user's decision on a retake of the lounge clip (about USD 1.00, not requested). Confirm consent to publishing before any of them is shared publicly.
 - Open items from 27 December are unchanged: user review of the four private clips, consent before sharing, the decision on Claudia's portrait clip, the motion comparison, credential rotation, review of the Seedance film, and review of the twelve December clips.
+
+## Fourth private HappyWan portrait clip with a white kitten — 29 December 2026
+
+- User requested one more funny video from the same private portrait series, with the same properties as the three clips above and a cozy little white cat added. The consent the user confirmed for the whole series covers this photo.
+- The kitten was added through the prompt only. The photo (1024×1536) was cropped to 1024×1365, scaled to 960×1280, stripped of metadata, and sent as `first_frame`.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Beige studio and the white kitten | `gen-vid-1798559834-XlE1KED4feKmMCGDsTeK` | USD 1.00 | ~3 min 51 s | 560×752, 24 fps, 20.04 s, H.264 + AAC |
+
+- The file passed a full FFmpeg decode. A one-frame-per-second sheet and a closer sequence of the kitten's entrance were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There was no retake.
+- The clip follows the timed beats closely: the kitten pops out from behind the lapel, both yawn, and it falls asleep under the chin. Observed deviations: the kitten appears about 1 s early, and its paw touches the cheek and chin rather than the glasses, which only slip slightly.
+
+### Session handoff — 29 December 2026 (updated)
+
+- All four clips of the series are finished and were moved to the user's local photo folder. Working files for this clip remain in the ignored `outputs/happywan-cat-20s-480p/`. The README film table is not changed.
+- OpenRouter spend on 29 December is now USD 4.00 (3.00 for the first three clips, 1.00 for this one).
+- The user replied "perfect" to the first three clips, so the optional retake of the lounge clip is not planned.
+- Open items: user review of the kitten clip with sound, and consent to publishing before any of the four clips is shared publicly. The open items from 27 December are unchanged.
