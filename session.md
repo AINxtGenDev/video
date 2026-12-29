@@ -615,3 +615,28 @@ The user reaffirmed that session information should be updated, committed, and p
 - The three finished videos are in the user's local photo folder, as requested. Working files remain in the ignored `outputs/happywan-birthday-20s-480p/`, `outputs/happywan-cabrio-20s-480p/`, and `outputs/happywan-dinner-cat-20s-480p/`.
 - OpenRouter spend on 29 December is now USD 7.00 (4.00 earlier, 3.00 for these clips).
 - Open items: user review of the three clips with sound. Consent of the two people shown was not discussed for these clips; confirm it before any of them is shared publicly. All earlier open items are unchanged.
+
+## Second version of the three family clips with new pictures — 29 December 2026
+
+- User supplied new versions of the three family pictures and requested the same three videos again. Prompts and settings are identical to the previous three clips (checked with `diff`): `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `aspect_ratio: "4:3"`, `generate_audio: true`, picture as `first_frame`.
+- First frames were prepared to match the earlier framing at 1280×960. The two cards (1536×1024) were scaled and extended with the tablecloth and sky strips from the earlier first frames, colour-matched at the seam. The photo (1448×1086) was cropped to 940×705 and scaled up.
+- A live catalog check before submission showed an unchanged price (USD 0.05 per second at 480p).
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Birthday card: the queen and the dishes | `gen-vid-1798573130-DqE7ywDGE71ebbexgX4L` | USD 1.00 | up to ~4 min 27 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Birthday card: convertible and galloping cow | `gen-vid-1798573138-zrXLym37Cb0LMFwSr0m2` | USD 1.00 | up to ~4 min 39 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Dining table and the white kitten | `gen-vid-1798573147-0Q0S4RcHEwX06WgYImVi` | USD 1.00 | up to ~4 min 14 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+
+- All three files passed a full FFmpeg decode. One-frame-per-second sheets and enlarged key frames of each clip were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There were no retakes.
+- Observed deviations:
+  - Dishes: the speech bubble disappears at about 18 s, when the brush is raised, and does not return. Falling confetti briefly covers part of the heading.
+  - Convertible: the speech bubble now stays to the end, but the raised candles touch its edge in the last two seconds.
+  - Kitten: as before, the napkin keeps its folded shape and disappears at about 10 s. The small print on the shirt was already garbled in the supplied picture.
+- Privacy: pictures, videos, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 29 December 2026 (night)
+
+- The three new videos were copied to the user's local photo folder next to the earlier versions, which were not overwritten. Working files are in the ignored `outputs/happywan-birthday-younger-20s-480p/`, `outputs/happywan-cabrio-younger-20s-480p/`, and `outputs/happywan-dinner-cat-younger-20s-480p/`.
+- OpenRouter spend on 29 December is now USD 10.00 (7.00 earlier, 3.00 for these clips).
+- Open items: user review of the new clips with sound, and the user's decision on a retake of the dishes clip because of the speech bubble (about USD 1.00, not requested). Consent of the two people shown is still not discussed; confirm it before any clip is shared publicly. All earlier open items are unchanged.
