@@ -589,3 +589,29 @@ The user reaffirmed that session information should be updated, committed, and p
 - OpenRouter spend on 29 December is now USD 4.00 (3.00 for the first three clips, 1.00 for this one).
 - The user replied "perfect" to the first three clips, so the optional retake of the lounge clip is not planned.
 - Open items: user review of the kitten clip with sound, and consent to publishing before any of the four clips is shared publicly. The open items from 27 December are unchanged.
+
+## Three private HappyWan family clips — 29 December 2026
+
+- User requested three more funny videos from private pictures, with the same properties as the clips above: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, picture as `first_frame`, prompt timed in 4-second beats, "no speech". These pictures are landscape, so `aspect_ratio: "4:3"` was used instead of `3:4`. The user asked for a white kitten in the third clip.
+- The request said "funny image" for the first one. It was read as a video because "same properties as last time" refers to the video settings.
+- Two sources are illustrated cards with lettering (1536×1024, 3:2). HappyWan has no 3:2, and cropping would have cut the lettering. The canvas was extended by 128 px instead: the tablecloth downward in one, the painted sky upward in the other. The third source is a photo (1600×1200), cropped to 1040×780 for larger faces. All first frames are 1280×960 without metadata.
+- For the cards, the prompt says that the lettering is printed on the paper and stays still. The headings remained correct and sharp in all checked frames.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Birthday card: the queen and the dishes | `gen-vid-1798571440-sI9MlSorS4XL4SVXpiVY` | USD 1.00 | up to ~6 min 7 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Birthday card: convertible and galloping cow | `gen-vid-1798571547-4UobvPBpgOMxMchQjOUG` | USD 1.00 | up to ~5 min 4 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Dining table and the white kitten | `gen-vid-1798571597-1LaeP8yXcQMcByaw1Jdf` | USD 1.00 | up to ~5 min 15 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+
+- All three files passed a full FFmpeg decode. One-frame-per-second sheets were visually checked, plus enlarged key frames of the convertible and kitten clips. Motion was not reviewed in playback and audio was measured, not auditioned. There were no retakes.
+- Observed deviations:
+  - Dishes: the raised brush covers part of the speech bubble from about 17 s.
+  - Convertible: the speech bubble fades out after about 5 s, and no clear wink was seen.
+  - Kitten: the napkin keeps its folded shape and disappears at about 10 s instead of landing on the table. The small print on the shirt is garbled.
+- Privacy: pictures, videos, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 29 December 2026 (evening)
+
+- The three finished videos are in the user's local photo folder, as requested. Working files remain in the ignored `outputs/happywan-birthday-20s-480p/`, `outputs/happywan-cabrio-20s-480p/`, and `outputs/happywan-dinner-cat-20s-480p/`.
+- OpenRouter spend on 29 December is now USD 7.00 (4.00 earlier, 3.00 for these clips).
+- Open items: user review of the three clips with sound. Consent of the two people shown was not discussed for these clips; confirm it before any of them is shared publicly. All earlier open items are unchanged.
