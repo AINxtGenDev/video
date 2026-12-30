@@ -665,4 +665,5 @@ The user reaffirmed that session information should be updated, committed, and p
 
 - Both finished videos were copied to the user's local photo folder, as requested. Working files are in ignored `outputs/` folders.
 - OpenRouter spend for these clips on 30 December: USD 2.00.
-- Open items: user review of both clips with sound; the user's decision on cropping the left edge of the dinner table clip because of the invented face (local edit, no cost); consent of the people in the pub photo before that clip is shared. All earlier open items are unchanged.
+- After delivery the user agreed to the offered crop of the dinner table clip. The invented face reached at most 37 px into the frame, so 40 px were cut on the left and 22 px at the bottom, and the picture was scaled back to 854×480 (H.264 CRF 15, audio copied unchanged). The new file is 20.04 s with 481 frames and passed a full FFmpeg decode. All frames from 14.5 to 15.8 s were checked, and the face is gone. In the opening seconds the crop trims a little of the hair and shoulder of the woman on the left. It was saved next to the uncropped version, which was not overwritten. There was no cost.
+- Open items: user review of the clips with sound; consent of the people in the pub photo before that clip is shared. All earlier open items are unchanged.
