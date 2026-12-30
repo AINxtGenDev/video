@@ -640,3 +640,29 @@ The user reaffirmed that session information should be updated, committed, and p
 - The three new videos were copied to the user's local photo folder next to the earlier versions, which were not overwritten. Working files are in the ignored `outputs/happywan-birthday-younger-20s-480p/`, `outputs/happywan-cabrio-younger-20s-480p/`, and `outputs/happywan-dinner-cat-younger-20s-480p/`.
 - OpenRouter spend on 29 December is now USD 10.00 (7.00 earlier, 3.00 for these clips).
 - Open items: user review of the new clips with sound, and the user's decision on a retake of the dishes clip because of the speech bubble (about USD 1.00, not requested). Consent of the two people shown is still not discussed; confirm it before any clip is shared publicly. All earlier open items are unchanged.
+
+## Two private HappyWan group clips with a white kitten; Kling and Seedance 2.6 checked — 30 December 2026
+
+- User requested two funny videos, each from one private group photo, with the same properties as the clips of 29 December and a cozy little white cat added: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, photo as `first_frame`, prompt timed in 4-second beats, "no speech".
+- **Kling 4.5 Preview** was the first choice for the dinner table clip, but OpenRouter's live video catalog has no Kling model. fal.ai lists it as `kling/v4.5-preview/image-to-video` (3–45 s, 480p draft or 1080p, USD 0.066 per second at 480p, about USD 1.32 for 20 s; [model page](https://fal.ai/kling-4.5), checked 30 December). The user has no fal.ai key, so nothing was sent there and HappyWan was used. A prepared but unused fal script is in the ignored `outputs/` folder.
+- **Seedance 2.6 Flash** (`bytedance/seedance-2.6-flash`) was tried with the dinner table photo at 720p and rejected with HTTP 400 before a job was created: "the input image 'content[1]' may contain real person". Photos of real people therefore do not work with this model on OpenRouter; consent makes no difference. No workaround with generated look-alike faces was attempted. The rejected request does not appear in the key's daily usage.
+- Seedance 2.6 facts from the live catalog: 4–30 s, no 480p (720p and 1080p; the full model also 4K), first and last frame, audio, seed. Estimated cost of a 20 s 720p clip from the token price: about USD 5.06 (`seedance-2.6`) or USD 2.03 (`seedance-2.6-flash`). The formula width × height × 24 × seconds / 1024 reproduces the billed Seedance 2.5 test of 8 November.
+- **Consent:** the user confirmed that everyone in the dinner table photo agrees to upload and a private clip. For the pub photo consent was not discussed. Publishing is not covered for either.
+- Preparation: the dinner table photo (1600×900) was scaled to 1280×720 and used with `16:9`, because a crop would have cut people off. The pub photo (1600×900) was cropped to 1200×900 for `4:3` and scaled to 1280×960, which removes uninvolved guests at the next table. Metadata was stripped from both.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Dinner table: the kitten copies the V signs | `gen-vid-1798630386-72nyLkzVArNm04IRv7Yk` | USD 1.00 | ~5 min 8 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+| Pub: the kitten photobombs and gives a toast | `gen-vid-1798630650-2IrEeaFn6ds2aMip0MBe` | USD 1.00 | ~5 min 27 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+
+- Both files passed a full FFmpeg decode. One-frame-per-second sheets and enlarged key frames were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There were no retakes.
+- Both clips follow the timed beats closely. Observed deviations:
+  - Dinner table: a person who is only partly visible in the photo leans into the left edge from about 14.8 to 15.5 s, with a face invented by the model.
+  - Pub: the kitten looks larger than "tiny", more like a young cat, and small lettering on the beer mats and one shirt is slightly garbled.
+- Privacy: photos, videos, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 30 December 2026
+
+- Both finished videos were copied to the user's local photo folder, as requested. Working files are in ignored `outputs/` folders.
+- OpenRouter spend for these clips on 30 December: USD 2.00.
+- Open items: user review of both clips with sound; the user's decision on cropping the left edge of the dinner table clip because of the invented face (local edit, no cost); consent of the people in the pub photo before that clip is shared. All earlier open items are unchanged.
