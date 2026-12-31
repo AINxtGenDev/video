@@ -696,3 +696,11 @@ The user reaffirmed that session information should be updated, committed, and p
 - All finished videos were copied to the user's local picture folder. Working files are in the ignored `outputs/happywan-one-glass-20s-480p/`, `outputs/happywan-comic-one-glass-20s-480p/`, `outputs/happywan-cat-jury-20s-480p/`, and `outputs/happywan-cat-kungfu-20s-480p/`.
 - OpenRouter spend on 31 December: USD 4.00.
 - Open items: user review of the four clips with sound. Consent of the people shown was not discussed; confirm it before any clip is shared. All earlier open items are unchanged.
+
+## Private HappyWan clip: kitchen kung fu duel with leek and baguette — 31 December 2026
+
+- User requested one more funny video with a kung fu fight and the same properties as the four clips above. The file name in the request did not exist, so the user was asked and chose a private kitchen photo of two people.
+- Preparation: the photo (3264×1836) was cropped to 2700×1519 for larger faces, scaled to 1280×720 for `16:9`, and stripped of metadata. Expected cost: USD 1.00.
+- **Status: rendering.** Job `gen-vid-1798722458-zJJrrqCIieyOuLIC8AXc` was submitted and had not finished when this entry was written. The result has not been checked yet.
+- To resume: `run.sh` in the ignored `outputs/happywan-kitchen-kungfu-20s-480p/` polls the job and downloads `video.mp4`. If it was interrupted, do not submit again; poll the `polling_url` in `submit.json`. Then check the clip, copy it to the user's local picture folder, and complete this entry.
+- Consent of the two people shown was not discussed; confirm it before the clip is shared.
