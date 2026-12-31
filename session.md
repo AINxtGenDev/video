@@ -668,3 +668,31 @@ The user reaffirmed that session information should be updated, committed, and p
 - After delivery the user agreed to the offered crop of the dinner table clip. The invented face reached at most 37 px into the frame, so 40 px were cut on the left and 22 px at the bottom, and the picture was scaled back to 854×480 (H.264 CRF 15, audio copied unchanged). The new file is 20.04 s with 481 frames and passed a full FFmpeg decode. All frames from 14.5 to 15.8 s were checked, and the face is gone. In the opening seconds the crop trims a little of the hair and shoulder of the woman on the left. It was saved next to the uncropped version, which was not overwritten. There was no cost.
 - Open items: user review of the clips with sound; consent of the people in the pub photo before that clip is shared. All earlier open items are unchanged.
 - The AI seal source `KI-generiertes Bild – Minimalistisches Siegel.png` (1285×1224 RGBA), untracked since 8 November, was added to the repository at the user's request. Its only embedded metadata is a C2PA provenance block (ChatGPT image model, 2026-10-16) without personal data.
+
+## Four private HappyWan clips: two giant glasses, a cat jury, and a kung fu duel — 31 December 2026
+
+- User requested funny videos from three private pictures, with the same properties as the clips of 29 and 30 December: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, picture as `first_frame`, prompt timed in 4-second beats, "no speech". One of the pictures was requested a second time with a kung fu fight.
+- A live catalog check before submission showed unchanged limits and price (USD 0.05 per second at 480p).
+- Preparation: the two 3:2 pictures (1536×1024) carry lettering only in the middle or well inside the left edge, so they were cropped to `4:3` and scaled to 1280×960 without cutting it. The comic panel was cropped just inside its black border. The third picture (1672×941) is already 16:9 and was scaled to 1280×720. Metadata was stripped from all of them.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Toast with a giant goblet and two straws | `gen-vid-1798721214-fKfRtX8IGvffBbppKhmM` | USD 1.00 | up to ~4 min 25 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Comic: giant wine glass and surfing duck | `gen-vid-1798721241-kQSXoUFK3KO72f6YU9aK` | USD 1.00 | up to ~4 min 17 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+| Chef and the cat jury | `gen-vid-1798721296-Bi9E8kaMxrIyGkcOEWkb` | USD 1.00 | up to ~4 min 41 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+| Chef and the cat jury: kung fu duel | `gen-vid-1798721385-pTW3VDBGHyDMWjeMRzed` | USD 1.00 | up to ~5 min 12 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+
+- All four files passed a full FFmpeg decode. One-frame-per-second sheets or denser frame sheets and enlarged key moments were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There were no retakes.
+- **Speech bubble repaired:** in the comic clip the model faded the bubble out at about 13.5 s, so it was missing for the last 6 s. The bubble was taken from the clip's own frames and laid over the rest of the video, with its tail passing behind the man's head when he leans in (H.264 CRF 15, BT.709 tags kept, audio stream identical by MD5). There was no cost. The script is `restore-bubble.py` in the clip's ignored `outputs/` folder, and the unrepaired version was kept.
+- Observed deviations:
+  - Toast: the flying cherry (about 7.5 s) and the straws (about 13–14 s) briefly pass in front of the lettering.
+  - Comic: the giant glass lifts slightly at about 13 s, and the duck briefly covers the edge of the bubble at about 9 s.
+  - Cat jury: small lettering on the shirt is garbled.
+  - Kung fu: the cat's paws touch the man's chest at about 10 s instead of gliding past, some white fluff stays on the hob, the floating mushrooms look slightly metallic, and the final laugh is only a smile.
+- Privacy: pictures, videos, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 31 December 2026
+
+- All finished videos were copied to the user's local picture folder. Working files are in the ignored `outputs/happywan-one-glass-20s-480p/`, `outputs/happywan-comic-one-glass-20s-480p/`, `outputs/happywan-cat-jury-20s-480p/`, and `outputs/happywan-cat-kungfu-20s-480p/`.
+- OpenRouter spend on 31 December: USD 4.00.
+- Open items: user review of the four clips with sound. Consent of the people shown was not discussed; confirm it before any clip is shared. All earlier open items are unchanged.
