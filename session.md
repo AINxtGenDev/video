@@ -711,3 +711,22 @@ The user reaffirmed that session information should be updated, committed, and p
 - The finished video was copied to the subfolder for videos that the user named, where the four earlier clips of this day already are. OpenRouter spend on 31 December is now USD 5.00.
 - Open items: user review of the five clips with sound. All earlier open items are unchanged.
 - Consent of the two people shown was not discussed; confirm it before the clip is shared.
+
+## Private HappyWan clip: the birthday fire brigade — 31 December 2026
+
+- User requested one more funny video from the same private pictures, with the same properties as the clips above. The picture (1536×1024, with lettering) was cropped to `4:3`, which keeps the lettering whole and trims only the chair and the outer edge of the cake, then scaled to 1280×960 and stripped of metadata.
+- A live catalog check before submission showed an unchanged price (USD 0.05 per second at 480p).
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Birthday fire brigade and the trick candles | `gen-vid-1798722894-oQ1p0dGM4BgZEcZC1lAq` | USD 1.00 | up to ~4 min 56 s | 752×560, 24 fps, 20.04 s, H.264 + AAC |
+
+- The file passed a full FFmpeg decode. Dense frame sheets and enlarged views of the toy firefighters and the lettering were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There was no retake.
+- The clip follows all timed beats closely, including the candles going out together and relighting from left to right. The lettering stays complete and sharp in all checked frames. Observed deviation: the two toy firefighters cheer with raised arms, but a clear high five was not seen.
+- Privacy: picture, video, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 31 December 2026 (updated)
+
+- All six videos of this day are in the user's local video folder. Working files for this clip are in the ignored `outputs/happywan-fire-brigade-20s-480p/`.
+- OpenRouter spend on 31 December is now USD 6.00.
+- Open items: user review of the six clips with sound. Consent of the people shown was not discussed; confirm it before any clip is shared. All earlier open items are unchanged.
