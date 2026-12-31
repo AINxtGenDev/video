@@ -700,7 +700,14 @@ The user reaffirmed that session information should be updated, committed, and p
 ## Private HappyWan clip: kitchen kung fu duel with leek and baguette — 31 December 2026
 
 - User requested one more funny video with a kung fu fight and the same properties as the four clips above. The file name in the request did not exist, so the user was asked and chose a private kitchen photo of two people.
-- Preparation: the photo (3264×1836) was cropped to 2700×1519 for larger faces, scaled to 1280×720 for `16:9`, and stripped of metadata. Expected cost: USD 1.00.
-- **Status: rendering.** Job `gen-vid-1798722458-zJJrrqCIieyOuLIC8AXc` was submitted and had not finished when this entry was written. The result has not been checked yet.
-- To resume: `run.sh` in the ignored `outputs/happywan-kitchen-kungfu-20s-480p/` polls the job and downloads `video.mp4`. If it was interrupted, do not submit again; poll the `polling_url` in `submit.json`. Then check the clip, copy it to the user's local picture folder, and complete this entry.
+- Preparation: the photo (3264×1836) was cropped to 2700×1519 for larger faces, scaled to 1280×720 for `16:9`, and stripped of metadata.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Kitchen duel with leek and baguette | `gen-vid-1798722458-zJJrrqCIieyOuLIC8AXc` | USD 1.00 | up to ~4 min 26 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+
+- The file passed a full FFmpeg decode. Dense frame sheets and enlarged key moments were visually checked. Motion was not reviewed in playback and audio was measured, not auditioned. There was no retake.
+- The clip follows the timed beats, from about 2 s early in the middle part. Observed deviations: a second pan appears on the hob at about 3.5 s, and a third baguette half lies on the hob from about 15 s although both people hold one. The pot lid hopping up was not seen in the checked frames.
+- The finished video was copied to the subfolder for videos that the user named, where the four earlier clips of this day already are. OpenRouter spend on 31 December is now USD 5.00.
+- Open items: user review of the five clips with sound. All earlier open items are unchanged.
 - Consent of the two people shown was not discussed; confirm it before the clip is shared.
