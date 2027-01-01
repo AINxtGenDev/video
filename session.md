@@ -799,3 +799,25 @@ The user reaffirmed that session information should be updated, committed, and p
 - Final video: 960×960, 24 fps, 45.33 s, H.264 + AAC, 24 MB, −16.9 LUFS. It passed a full FFmpeg decode. Frame sheets, both repairs, and the final frame were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
 - The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-comic-dragon-480p/`. OpenRouter spend on 1 January is now USD 4.60.
 - Open items: user review with sound. Consent of the person shown was not discussed; confirm it before the video is shared.
+
+## Third animated comic: the duckling learns to ski — 1 January 2027
+
+- User requested the same kind of video for a third private nine-panel comic page (1254×1254, German speech bubbles, a woman and a duckling on skis). Method, settings, and assembly are unchanged: one 4-second HappyWan clip per panel at 480p, no retakes, no repairs.
+
+| Panel | Job ID | Reported cost |
+| --- | --- | ---: |
+| 1: The first ski lesson | `gen-vid-1798800222-v5I2PaQKujQDY6qy7ZZT` | USD 0.20 |
+| 2: A question about braking | `gen-vid-1798800222-SkgofH9nPoQI2iNGVRub` | USD 0.20 |
+| 3: The snowplough | `gen-vid-1798800222-O0GU0BshaxipNURBl4H2` | USD 0.20 |
+| 4: The magic word | `gen-vid-1798800222-zQEvFBEq5UiOco67F4Pm` | USD 0.20 |
+| 5: The downhill race | `gen-vid-1798800222-25pQae9lxdaRc5tOR3gl` | USD 0.20 |
+| 6: Into the pizzeria | `gen-vid-1798800222-qI0FMaC5KMdqxyrflvSB` | USD 0.20 |
+| 7: The woman brakes | `gen-vid-1798800222-SSpVUxAsZxdilxbtbXgt` | USD 0.20 |
+| 8: Pizza with a candle | `gen-vid-1798800222-oviQQhg2H4wjCP7C35oY` | USD 0.20 |
+| 9: The birthday table | `gen-vid-1798800222-n0EPJBKUhG4OANamLAae` | USD 0.20 |
+
+- Total cost: USD 1.80. The music is a new synthesized tune (polka, gallop, tarantella) and ends with the public-domain melody "Happy Birthday to You".
+- A frame-difference check found no hard cut in the nine clips, and the lettering stays in place. Observed deviations: in panel 5 a ski pole passes behind the "WUSCH!" sign, so that its tip is seen separately below the sign; in panel 9 the woman's hair briefly covers the edge of the first letter in the second line of the banner.
+- Final video: 960×960, 24 fps, 45.33 s, H.264 + AAC, 31 MB, −18.0 LUFS. It passed a full FFmpeg decode. Frame sheets, close-ups of panels 5 and 6, and the final page were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
+- The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-comic-ski-480p/`. OpenRouter spend on 1 January is now USD 6.40.
+- Open items: user review with sound. Consent of the person shown was not discussed; confirm it before the video is shared.
