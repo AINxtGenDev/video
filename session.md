@@ -848,3 +848,26 @@ The user reaffirmed that session information should be updated, committed, and p
 - Five finished videos of this day are in the user's local picture folder: the mountain bike clip and four animated comics.
 - OpenRouter spend on 1 January: USD 8.20 (1.00 for the clip, 7.20 for the comics).
 - Open items: user review of all five videos with sound, in particular the music level in the comics. Consent of the people shown was not discussed; confirm it before any video is shared. All earlier open items are unchanged.
+
+## Three private HappyWan clips: endless bike jump, ski dog, and stolen chocolate — 1 January 2027
+
+- User requested funny videos from three private pictures (1536×1024, one woman on a mountain bike, on skis, and on a rock face), with the same properties as the last single clip: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, picture as `first_frame`, prompt timed in 4-second beats, "no speech".
+- One difference: `aspect_ratio` was left out. The pictures are 3:2, which HappyWan does not offer as a value, and a 16:9 crop would have cut the first picture. The output kept the 3:2 shape (784×522), as seen before with the comic panels.
+- A live catalog check before submission showed an unchanged price (USD 0.05 per second at 480p). The pictures were scaled to 1248×832 and stripped of metadata.
+
+| Clip | Job ID | Reported cost | Time |
+| --- | --- | ---: | --- |
+| Endless bike jump with an eagle, a paragliding cow, and three marmots | `gen-vid-1798803073-Do68WF4JteD3kqb7rcbh` | USD 1.00 | 297 s |
+| Ski jump with a Saint Bernard on a snowboard, penguins, and a polite snowman | `gen-vid-1798803108-s8tyWVov3EQewliz3DYl` | USD 1.00 | 265 s |
+| Climber, ibex, marmot, and a bird that steals the chocolate | `gen-vid-1798803108-M0xFe6EuvZYxAT1cN0R3` | USD 1.00 | 265 s |
+
+- All three files have 784×522, 24 fps, 20.04 s, H.264 + AAC, and passed a full FFmpeg decode. A scene-change check found no hard cut. One-frame-per-second sheets and denser sheets of the fast parts were visually checked. Motion was not reviewed in playback and audio was measured (mean −25.6 / −26.0 / −24.8 dB, max −5.2 / −1.5 / −4.8 dB), not auditioned. There were no retakes.
+- Observed deviations. Bike: the crowd does not visibly turn its heads, because it is out of frame at that moment. Ski: the snow also turns the woman into a snow figure, which the prompt did not ask for; the penguins stay mostly free of snow, and their number changes between four and five; the dog seems to run beside its board in some frames. Climbing: the bird comes from the left instead of the right; the second chocolate bar comes out already unwrapped; the marmot's helmet gets a small emblem near the end.
+- Privacy: pictures, videos, and their file names stay out of Git. The README film table is not changed.
+- The finished videos are in the user's local picture folder, as requested. Working files are in the ignored `outputs/happywan-{gorge-jump,ski-jump,climb-chocolate}-20s-480p/`.
+
+### Session handoff — 1 January 2027 (second update)
+
+- Eight finished videos of this day are in the user's local picture folder: four single clips and four animated comics.
+- OpenRouter spend on 1 January: USD 11.20 (4.00 for the single clips, 7.20 for the comics).
+- Open items: user review of all eight videos with sound. Consent of the people shown was not discussed; confirm it before any video is shared. All earlier open items are unchanged.
