@@ -775,3 +775,27 @@ The user reaffirmed that session information should be updated, committed, and p
 - Both finished videos of this day are in the user's local picture folder. Working files and scripts for the comic are in the ignored `outputs/happywan-comic-nine-panels-480p/`.
 - OpenRouter spend on 1 January: USD 2.80 (1.00 mountain bike clip, 1.80 comic).
 - Open items: user review of both videos with sound, in particular the music level in the comic. Consent of the person shown was not discussed; confirm it before either video is shared. All earlier open items are unchanged.
+
+## Second animated comic: the birthday dragon — 1 January 2027
+
+- User requested the same kind of video for another private nine-panel comic page (1254×1254, German caption boxes, a woman and a small dragon). Method, settings, and assembly are the same as for the first comic: one 4-second HappyWan clip per panel at 480p, no retakes.
+
+| Panel | Job ID | Reported cost |
+| --- | --- | ---: |
+| 1: The birthday wish | `gen-vid-1798799898-GrR8ezugTgcHSzdlloRh` | USD 0.20 |
+| 2: The dragon reports for duty | `gen-vid-1798799898-6iVnq2D9LFmOUDvnLqdR` | USD 0.20 |
+| 3: Please blow out the candle | `gen-vid-1798799898-ffnYu9ZFzoPxcbKuuzoA` | USD 0.20 |
+| 4: The mighty flame | `gen-vid-1798799898-XDrdls762c9A37Q7PxyZ` | USD 0.20 |
+| 5: The candle survives | `gen-vid-1798799898-DDQgKoinWjwc2NXBzZNp` | USD 0.20 |
+| 6: Plan B with popcorn kernels | `gen-vid-1798799898-4eVhiT1Ebd67sL9YwyAA` | USD 0.20 |
+| 7: Popcorn fountain | `gen-vid-1798799898-dgFyOXLlOPJBmjYCuN5a` | USD 0.20 |
+| 8: Popcorn party | `gen-vid-1798799898-4zdSHPOWIOpfCxm8mVCM` | USD 0.20 |
+| 9: The sleeping dragon and the dishes | `gen-vid-1798799899-TStqD4dpYk7aFFwMrYLh` | USD 0.20 |
+
+- Total cost: USD 1.80. The music is a new synthesized tune that follows the story and quotes the public-domain melody "Happy Birthday to You" at the start and the end.
+- **Repaired without cost:** in panel 4 the model cut to another shot without the caption in the very last frame, which was replaced by the frame before it. In panel 5 a strand of hair seemed to come out of the woman's mouth; frames 50–75 were left out and bridged with slower motion and a 10-frame dissolve.
+- A frame-difference check of all nine clips found no other hard cut, and the captions stay unchanged in all other frames.
+- Observed deviation: in panel 4 the cake is still pink when the flame stops, and it is charred only in the next panel.
+- Final video: 960×960, 24 fps, 45.33 s, H.264 + AAC, 24 MB, −16.9 LUFS. It passed a full FFmpeg decode. Frame sheets, both repairs, and the final frame were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
+- The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-comic-dragon-480p/`. OpenRouter spend on 1 January is now USD 4.60.
+- Open items: user review with sound. Consent of the person shown was not discussed; confirm it before the video is shared.
