@@ -746,3 +746,32 @@ The user reaffirmed that session information should be updated, committed, and p
 - Privacy: picture, video, and their file names stay out of Git. The README film table is not changed.
 - The finished video is in the user's local picture folder, as requested. Working files are in the ignored `outputs/happywan-mountain-bike-20s-480p/`.
 - Open items: user review of the clip with sound. Consent of the person shown was not discussed; confirm it before the clip is shared. All earlier open items are unchanged.
+
+## Private animated nine-panel birthday comic — 1 January 2027
+
+- User requested an animated version with sound of one private picture, a comic page (1254×1254) with nine panels, German speech bubbles, a cyclist, and a cat in a backpack.
+- Each panel was cut out, scaled, stripped of metadata, and animated on its own, because faces and lettering would be too small if the whole page were animated at 480p. Settings: `alibaba/happywan`, `duration: 4`, `resolution: "480p"`, `generate_audio: true`, panel as `first_frame`, "no speech, no music".
+- **Finding:** with `aspect_ratio` left out, HappyWan kept the shape of each panel (see the sizes below). One panel was tested first for USD 0.20. The lettering stayed complete and sharp in all nine clips, so no repair was needed.
+
+| Panel | Job ID | Reported cost | Output |
+| --- | --- | ---: | --- |
+| 1: The small birthday ride | `gen-vid-1798799403-2ADF3DIjbkcKjOzyZXzL` | USD 0.20 | 634×644 |
+| 2: The cat and the map | `gen-vid-1798799402-M1OOXdB9XlWo0mw5tqqr` | USD 0.20 | 614×666 |
+| 3: Across the alpine meadow | `gen-vid-1798799403-HCL3mqZoBUqUutukXndI` | USD 0.20 | 650×628 |
+| 4: The steep climb | `gen-vid-1798799403-0wm6gO8fCqCJlOdjIvSF` | USD 0.20 | 650×628 |
+| 5: One more bend | `gen-vid-1798799253-FnQ9gU3ugCkXV6axTe7W` | USD 0.20 | 596×686 |
+| 6: The endless mountain road | `gen-vid-1798799403-eozXkRmj7gMn0ZwIDGfw` | USD 0.20 | 696×588 |
+| 7: Exhausted at the hut | `gen-vid-1798799403-yPNnKAIYut0J0wNbcIGH` | USD 0.20 | 640×640 |
+| 8: The birthday cake | `gen-vid-1798799403-35JPtZBmvZcYnYZymXXx` | USD 0.20 | 588×696 |
+| 9: The birthday table | `gen-vid-1798799403-ySDV1CfKuEuTcLyz2cZN` | USD 0.20 | 686×596 |
+
+- All nine clips have 97 frames at 24 fps (4.04 s, H.264 + AAC). Total cost: USD 1.80. There were no retakes.
+- Assembly without further cost: a camera starts on the whole page, moves from panel to panel, and ends on the whole page with all nine panels moving. The music is an original accordion tune synthesized by a script and timed to the panels; the last panel uses the public-domain melody "Happy Birthday to You". The sounds of the clips were mixed with the music.
+- Final video: 960×960, 24 fps, 45.33 s, 1088 frames, H.264 + AAC, 31 MB, −17.1 LUFS. It passed a full FFmpeg decode. A sheet of the whole video, one camera move, and the final frame were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
+- Privacy: picture, video, and their file names stay out of Git. The README film table is not changed.
+
+### Session handoff — 1 January 2027
+
+- Both finished videos of this day are in the user's local picture folder. Working files and scripts for the comic are in the ignored `outputs/happywan-comic-nine-panels-480p/`.
+- OpenRouter spend on 1 January: USD 2.80 (1.00 mountain bike clip, 1.80 comic).
+- Open items: user review of both videos with sound, in particular the music level in the comic. Consent of the person shown was not discussed; confirm it before either video is shared. All earlier open items are unchanged.
