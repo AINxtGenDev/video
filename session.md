@@ -730,3 +730,19 @@ The user reaffirmed that session information should be updated, committed, and p
 - All six videos of this day are in the user's local video folder. Working files for this clip are in the ignored `outputs/happywan-fire-brigade-20s-480p/`.
 - OpenRouter spend on 31 December is now USD 6.00.
 - Open items: user review of the six clips with sound. Consent of the people shown was not discussed; confirm it before any clip is shared. All earlier open items are unchanged.
+
+## Private HappyWan clip: the mountain bike crowd — 1 January 2027
+
+- User requested a funny mountain bike video with a lot of people from one private picture (a painted-style portrait of one woman), with the same properties as the clips of 31 December: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `aspect_ratio: "16:9"`, `generate_audio: true`, picture as `first_frame`, prompt timed in 4-second beats, "no speech".
+- A live catalog check before submission showed an unchanged price (USD 0.05 per second at 480p). The picture (1672×941) was scaled to 1280×720 and stripped of metadata.
+- The picture shows only an indoor portrait, so the prompt moves to the forest trail with a curtain that sweeps across the whole frame at about 3.5 s.
+
+| Clip | Job ID | Reported cost | Time | Output (`ffprobe`) |
+| --- | --- | ---: | --- | --- |
+| Mountain bike crowd, cow, and mud puddle | `gen-vid-1798799067-P1uOiQYSxyADKAvuRD0F` | USD 1.00 | up to ~4 min 40 s | 854×480, 24 fps, 20.04 s, H.264 + AAC |
+
+- The file passed a full FFmpeg decode. A one-frame-per-second sheet and three denser sheets of the fast parts were visually checked. Motion was not reviewed in playback and audio was measured (mean −27.1 dB, max −6.6 dB), not auditioned. There was no retake.
+- The clip follows all timed beats. Observed deviations: the wallpaper rings change, but do not clearly spin like wheels; the twins ride two separate bikes instead of a tandem; the tuba player wears ordinary shorts; the hen and the tuba are not visible in the checked frames after the mud splash; small lettering on the bike frames is garbled.
+- Privacy: picture, video, and their file names stay out of Git. The README film table is not changed.
+- The finished video is in the user's local picture folder, as requested. Working files are in the ignored `outputs/happywan-mountain-bike-20s-480p/`.
+- Open items: user review of the clip with sound. Consent of the person shown was not discussed; confirm it before the clip is shared. All earlier open items are unchanged.
