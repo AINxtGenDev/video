@@ -910,6 +910,7 @@ The user reaffirmed that session information should be updated, committed, and p
 ### Session handoff — 2 January 2027
 
 - Two finished New Year's videos are in the user's local picture folder. Reported OpenRouter cost on 2 January: USD 2.00.
-- Open items: user review of both videos with sound. The user confirmed that all people shown belong to the family; publishing was not discussed. All earlier open items are unchanged.
+- User review: the user approved both New Year's videos on 2 January 2027 ("videos are ok"). No changes were requested.
+- Open items: none for these two videos. The user confirmed that all people shown belong to the family; publishing was not discussed. All earlier open items are unchanged.
 - Title languages differ: the first video says "Happy New Year 2027!", the second "Prosit Neujahr 2027!". The user was told that either can be changed without new generation cost.
 - To change a title, edit the text in `assemble.py` of the working folder (first video: `TXT`; second video: the tuple in the `for txt,size,base,t0` loop). Then run `bash render.sh 7` and `bash mix.sh` in that folder, check that the title does not touch the picture edge, and copy `final.mp4` to the local picture folder.
