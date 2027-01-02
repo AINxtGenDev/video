@@ -871,3 +871,22 @@ The user reaffirmed that session information should be updated, committed, and p
 - Eight finished videos of this day are in the user's local picture folder: four single clips and four animated comics.
 - OpenRouter spend on 1 January: USD 11.20 (4.00 for the single clips, 7.20 for the comics).
 - Open items: user review of all eight videos with sound. Consent of the people shown was not discussed; confirm it before any video is shared. All earlier open items are unchanged.
+
+## Private animated New Year's greeting 2027 — 2 January 2027
+
+- User requested a funny New Year's greeting video from one private photo collage (1936×1936, four pictures on gold glitter), with the same properties as the last clips: `alibaba/happywan`, 480p, `generate_audio: true`, picture as `first_frame`, `aspect_ratio` left out, "no speech", 20 generated seconds for USD 1.00. The method is the one used for the comics: every picture is animated on its own and a camera moves over the page.
+- **The family selfie was not animated and not uploaded**, because it shows a child. It stays the original photo and only moves as a whole card. The other three pictures were cut out, scaled, and stripped of metadata.
+
+| Picture | Job ID | Length | Reported cost | Output |
+| --- | --- | ---: | ---: | --- |
+| Fireworks in the village with a waltzing snowman and a piglet | `gen-vid-1798881047-N4wK4kmmpXyzKAuwyp02` | 7 s | USD 0.35 | 548×746 |
+| Piglet on a firework rocket | `gen-vid-1798881048-9ac93nDOO38HmF4YyGpR` | 4 s | USD 0.20 | 802×510 |
+| Piglet sneezes gold glitter behind the golden 2027 | `gen-vid-1798881048-N8lQJBfEjYcqJQwKRBP1` | 9 s | USD 0.45 | 548×746 |
+
+- There were no retakes, and a scene-change check found no hard cut. The numbers stay readable in all checked frames.
+- Added without cost: glitter twinkles, confetti, the title "Happy New Year 2027!", and a synthesized arrangement of "The Blue Danube" (Johann Strauss II, 1867, public domain) at one bar per second, mixed with the sounds of the clips.
+- Repaired: a thin dark line under one picture. The picture edges on the page had been estimated 1–4 px too small; they are now measured.
+- Final video: 960×960, 24 fps, 23.5 s, 564 frames, H.264 + AAC, 19 MB, −17.2 LUFS, true peak −1.2 dBFS. It passed a full FFmpeg decode. Frame sheets and close-ups were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
+- Observed deviations: in the village picture the framing widens slightly and more dark figures appear in the distance; the piglet stands behind the numbers instead of in front of them and loses its party hat when it sneezes.
+- Consent: the user confirmed that all people shown belong to the family. Publishing was not discussed.
+- Privacy: picture, video, and their file names stay out of Git. The README film table is not changed. The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-new-year-2027-480p/`.
