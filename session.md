@@ -870,7 +870,8 @@ The user reaffirmed that session information should be updated, committed, and p
 
 - Eight finished videos of this day are in the user's local picture folder: four single clips and four animated comics.
 - OpenRouter spend on 1 January: USD 11.20 (4.00 for the single clips, 7.20 for the comics).
-- Open items: user review of all eight videos with sound. Consent of the people shown was not discussed; confirm it before any video is shared. All earlier open items are unchanged.
+- User review: on 2 January 2027 the user approved all eight videos of 1 January ("ok too"). No changes were requested. This closes the review items in the sections above for that day.
+- Open items: consent of the people shown was not discussed; confirm it before any video is shared. All earlier open items are unchanged.
 
 ## Private animated New Year's greeting 2027 — 2 January 2027
 
@@ -911,6 +912,7 @@ The user reaffirmed that session information should be updated, committed, and p
 
 - Two finished New Year's videos are in the user's local picture folder. Reported OpenRouter cost on 2 January: USD 2.00.
 - User review: the user approved both New Year's videos on 2 January 2027 ("videos are ok"). No changes were requested.
-- Open items: none for these two videos. The user confirmed that all people shown belong to the family; publishing was not discussed. All earlier open items are unchanged.
+- The user also approved the eight videos of 1 January on the same day.
+- Open items: none for these two videos. The user confirmed that all people shown belong to the family; publishing was not discussed. Still open from before: user review of the six clips of 31 December 2026, and consent before any clip of 31 December or 1 January is shared. All other earlier open items are unchanged.
 - Title languages differ: the first video says "Happy New Year 2027!", the second "Prosit Neujahr 2027!". The user was told that either can be changed without new generation cost.
 - To change a title, edit the text in `assemble.py` of the working folder (first video: `TXT`; second video: the tuple in the `for txt,size,base,t0` loop). Then run `bash render.sh 7` and `bash mix.sh` in that folder, check that the title does not touch the picture edge, and copy `final.mp4` to the local picture folder.
