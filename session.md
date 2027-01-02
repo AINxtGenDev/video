@@ -890,3 +890,24 @@ The user reaffirmed that session information should be updated, committed, and p
 - Observed deviations: in the village picture the framing widens slightly and more dark figures appear in the distance; the piglet stands behind the numbers instead of in front of them and loses its party hat when it sneezes.
 - Consent: the user confirmed that all people shown belong to the family. Publishing was not discussed.
 - Privacy: picture, video, and their file names stay out of Git. The README film table is not changed. The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-new-year-2027-480p/`.
+
+## Second private New Year's video: the cow on ice skates — 2 January 2027
+
+- User asked for another funny video from the same private collage. The fireworks picture was used as `first_frame` with the same properties: `alibaba/happywan`, `duration: 20`, `resolution: "480p"`, `generate_audio: true`, `aspect_ratio` left out, prompt timed in 4-second beats, "no speech".
+
+| Try | Job ID | Result | Reported cost |
+| --- | --- | --- | ---: |
+| 1: conga line of animals | `gen-vid-1798881597-rmnJB0rD42bowVxwRDgi` | failed: `DataInspectionFailed`, "Green net check rejected video (output)" | none |
+| 2: simpler scene | `gen-vid-1798881892-yNMRkXGPuIbzABHRfN4d` | completed after 264 s, 548×746, 20.04 s | USD 1.00 |
+
+- **Finding:** HappyWan can reject a finished clip in its own output check, without a reason. The second prompt left out animals holding on to each other, hip shaking, and falling over, and passed. It is not known which part caused the rejection. The failed job has no billing record (HTTP 404), and the day's total on the key (USD 2.01) is explained by the two finished videos except for USD 0.01.
+- Story: a cow with a party hat glides in on ice skates and turns a pirouette, the moon becomes a mirror ball, a sheep and a piglet join, and the cow blows a party blower under a golden firework.
+- Added without cost: an ending in which the original selfie swings in with its glitter frame, the title "Prosit Neujahr 2027!", confetti, and a synthesized polka arrangement of "Auld Lang Syne" (traditional, public domain). The selfie shows a child, so it was again neither uploaded nor animated.
+- Final video: 822×1120, 24 fps, 24.0 s, 576 frames, H.264 + AAC, 17 MB, −17.1 LUFS, true peak −1.3 dBFS. It passed a full FFmpeg decode. A frame sheet, the two moments flagged by the scene-change check (both are firework flashes), and the ending were visually checked. Motion was not reviewed in playback and the sound was measured, not auditioned.
+- Observed deviations: the camera moves slowly to the right, so the person in the long coat leaves the picture after about 7 s; the mirror ball sits behind the roof instead of rising high into the sky.
+- Privacy: picture, video, and their file names stay out of Git. The README film table is not changed. The finished video is in the user's local picture folder. Working files are in the ignored `outputs/happywan-new-year-polonaise-20s-480p/`.
+
+### Session handoff — 2 January 2027
+
+- Two finished New Year's videos are in the user's local picture folder. Reported OpenRouter cost on 2 January: USD 2.00.
+- Open items: user review of both videos with sound. The user confirmed that all people shown belong to the family; publishing was not discussed. All earlier open items are unchanged.
